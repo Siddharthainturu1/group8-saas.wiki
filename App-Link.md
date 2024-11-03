@@ -1,10 +1,15 @@
-# Deployed Application Link
+# Application Demonstration
 
-**Description:** This page provides access to the live application that utilizes the Google Cloud Vision API for image labeling.
+This page contains screenshots demonstrating the functionality of the application, showcasing the results before and after the image is processed using the Google Cloud Vision API.
 
-**Application Link:** [View the Application](https://g8-saas.el.r.appspot.com/)
+## Before Uploading the Image
+![Before Upload]
+![image](https://github.com/user-attachments/assets/5dab8c50-bfd6-4104-8fd6-e07ced69c597)
 
-**How to Use the Application:**
-1. Click on the link above to open the application.
-2. Use the provided form to upload an image.
-3. After uploading, the application will display the detected labels on the same page.
+
+*Description: This screenshot shows the initial state of the application before an image is uploaded.*
+
+## After Uploading the Image
+![After Upload]
+
+*Description: This screenshot displays the application after an image is uploaded, showing the detected labels returned by the Google Cloud Vision API.*
