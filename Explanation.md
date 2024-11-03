@@ -121,7 +121,7 @@ Before deploying, ensure you have:
    ```
 
 5. **Visit Your Deployed Application**:
-   - After a successful deployment, you can access your application via the URL provided by GAE, typically in the format: `https://<your-project-id>.appspot.com`.
+   - After a successful deployment, you can access your application via the URL provided by GAE, typically in the format: `[https://<your-project-id>.appspot.com](https://g8-saas.el.r.appspot.com/)`.
 
 ### Troubleshooting
 
