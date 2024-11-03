@@ -1,4 +1,4 @@
-# Application Demonstration
+
 
 This page contains screenshots demonstrating the functionality of the application, showcasing the results before and after the image is processed using the Google Cloud Vision API.
 
